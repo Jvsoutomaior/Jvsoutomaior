@@ -1,15 +1,15 @@
-Software Engineering undergraduate at [University of Brasília (UnB)](https://www.unb.br/)
+Software Engineering graduate at [University of Brasília (UnB)](https://www.unb.br/)
 
 Interested in:
-- Backend Development with Spring Boot, FastAPI and .NET
+- Backend Development
 - Software Architecture
-- Cloud Computing
+- Devops
+- Cloud Computing (AWS)
 - Artificial Intelligence
 - Operating Systems (especially Linux)
 - Open Source Software
-- Game Development
 
 Other interests:
 - Project Management
 - Entrepreneurship
-- Game Design
+- Game Design and Game Development
