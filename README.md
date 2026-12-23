@@ -13,3 +13,6 @@ Other interests:
 - Project Management
 - Entrepreneurship
 - Game Design and Game Development
+
+[Resume (en)](https://jvsoutomaior.github.io/curriculo-latex/cv_en.pdf) <br>
+[Resume (pt-br)](https://jvsoutomaior.github.io/curriculo-latex/cv_pt.pdf)
